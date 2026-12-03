@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ismail Portfolio</title>
+<meta name="description" content="The portfolio of Mohammed Ismail, a social media and content strategist from Visakhapatnam working with clients in Vizag, Hyderabad and Dubai: content strategy, influencer marketing and brand building.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&family=Inter:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-grade="opening">
+
+<!-- ========== INTRO: film leader ========== -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="leader">
+    <div class="leader__ring"></div><div class="leader__ring leader__ring--in"></div>
+    <div class="leader__sweep"></div>
+    <div class="leader__cross"></div>
+    <div class="leader__num" id="leaderNum">3</div>
+  </div>
+  <div class="intro__presents"><span>Mohammed Ismail</span> presents</div>
+  <button class="intro__skip" id="skipIntro" data-cursor="Skip">Skip intro →</button>
+</div>
+
+<!-- ========== CURSOR ========== -->
+<div class="cursor" id="cursor" aria-hidden="true">
+  <i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+  <span class="cursor__label" id="cursorLabel"></span>
+</div>
+<div class="grain" aria-hidden="true"></div>
+<div class="flash" id="flash" aria-hidden="true"></div>
+
+<!-- ========== HEADER ========== -->
+<header class="hdr" id="hdr">
+  <a href="#top" class="brand" data-cursor="Home" aria-label="Mohammed Ismail, back to top">
+    <svg class="lens" viewBox="0 0 40 40" aria-hidden="true">
+      <circle cx="20" cy="20" r="18" class="lens__ring"/>
+      <circle cx="20" cy="20" r="12.5" class="lens__glass"/>
+      <g id="pupil"><circle cx="20" cy="20" r="5.2" class="lens__iris"/><circle cx="18.2" cy="18.2" r="1.5" class="lens__glint"/></g>
+      <clipPath id="lensClip"><circle cx="20" cy="20" r="12.5"/></clipPath>
+      <rect x="2" y="2" width="36" height="36" class="lens__lid" clip-path="url(#lensClip)"/>
+    </svg>
+    <span class="brand__name">Mohammed Ismail</span><span class="brand__tag">Portfolio</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#season" data-cursor="Go">Episodes</a>
+    <a href="#about" data-cursor="Go">About</a>
+    <a href="#contact" data-cursor="Go">Contact</a>
+  </nav>
+  <div class="hdr__right">
+    <button class="pill pill--cut" id="openCut" data-cursor="30 sec">Recruiter cut</button>
+    <button class="sound" id="sound" aria-pressed="false" aria-label="Sound" data-cursor="Sound">
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="sound__label">Sound off</span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ========== SCENE 01: OPENING ========== -->
+<section class="hero scene" id="opening" data-grade="opening" data-scene="Opening">
+  <div class="hero__bar hero__bar--t"></div><div class="hero__bar hero__bar--b"></div>
+  <div class="hero__spot" aria-hidden="true"></div>
+  <p class="hero__eyebrow mono"><span class="rec"></span> REC · Take <b id="take">01</b> · Visakhapatnam · Hyderabad · Dubai · 2026</p>
+  <h1 class="hero__title">
+    <span class="hero__word hero__word--back"><span class="hero__pf">The portfolio of </span>Mohammed</span>
+    <span class="hero__word hero__word--front">Ismail</span>
+  </h1>
+  <div class="hero__copy">
+    <figure class="bobble" id="bobble">
+      <img class="bobble__blur" src="assets/bobble-body.webp" alt="" width="349" height="960" draggable="false">
+      <img class="bobble__body" src="assets/bobble-body.webp" alt="" width="349" height="960" draggable="false">
+      <img class="bobble__head" id="bobbleHead" src="assets/bobble-head.webp" alt="A bobblehead of Mohammed Ismail in a checked shirt" width="349" height="960" draggable="false">
+      <span class="bobble__hit" id="bobbleHit" data-cursor="Flick" role="button" tabindex="0" aria-label="Flick the bobblehead"></span>
+      <figcaption class="bobble__hint serif" aria-hidden="true">go on, flick my head ↙</figcaption>
+    </figure>
+    <p class="hero__tag">Content strategy, influencer marketing and brand building.</p>
+    <div class="hero__ctas">
+      <a href="#season" class="btn btn--ac" data-cursor="Roll">Watch the episodes ↓</a>
+      <button class="btn btn--ghost" data-open-cut data-cursor="30 sec">Recruiter cut · 30s</button>
+    </div>
+  </div>
+  <div class="billing" aria-hidden="true">
+    <b>Mohammed Ismail</b><br><b>The portfolio</b><br>
+    content strategy · influencer marketing · shoots<br>
+    <b>Now showing in Vizag, Hyderabad &amp; Dubai</b>
+  </div>
+  <p class="hero__hint mono" aria-hidden="true">Move the mouse · flick the bobblehead</p>
+</section>
+
+<!-- ========== SCENE 02: TRAILER ========== -->
+<section class="trailer scene" id="trailer" data-grade="trailer" data-scene="Trailer">
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" data-dir="1">Strategist <em>✦</em> Shoot coordinator <em>✦</em> Creator wrangler <em>✦</em> Brand builder <em>✦</em> Script writer <em>✦</em> Strategist <em>✦</em> Shoot coordinator <em>✦</em> Creator wrangler <em>✦</em> Brand builder <em>✦</em> Script writer <em>✦</em></div>
+  </div>
+  <div class="marquee marquee--out" aria-hidden="true">
+    <div class="marquee__track" data-dir="-1">Instagram <em>●</em> Facebook <em>●</em> LinkedIn <em>●</em> YouTube <em>●</em> Meta ads <em>●</em> Claude <em>●</em> Instagram <em>●</em> Facebook <em>●</em> LinkedIn <em>●</em> YouTube <em>●</em> Meta ads <em>●</em> Claude <em>●</em></div>
+  </div>
+  <div class="wrap">
+    <p class="trailer__line reveal">A CS graduate who speaks both languages: <span class="serif">code and content.</span></p>
+    <div class="stats">
+      <div class="stat reveal"><div class="flap" data-flap="20+"></div><p class="stat__l">Brands</p></div>
+      <div class="stat reveal"><div class="flap" data-flap="55–65"></div><p class="stat__l">Posts a week</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SCENE 03: SEASON ========== -->
+<section class="season scene" id="season" data-grade="season" data-scene="Episodes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="mono kicker">Season 01 · selected work</p>
+      <h2 class="h2">The episodes</h2>
+      <p class="sec-sub">Selected work from around 20 brands, for clients in Vizag, Hyderabad and Dubai. Three episodes: how I write, how I cast creators, and one full season on the race track. Pick one to play it.</p>
+    </div>
+    <div class="posters">
+      <article class="poster poster--writers reveal" tabindex="0" role="button" data-episode="writers" data-cursor="Play" aria-label="Open episode 01, The writers' room">
+        <div class="poster__media poster__media--writers" aria-hidden="true">
+          <div class="sheet">
+            <p class="sheet__h">Script · client · draft 1</p>
+            <p><b>Hook</b><mark>first two seconds</mark></p>
+            <p><b>Body</b>beats, not paragraphs</p>
+            <p><b>Close</b>one ask</p>
+            <p><b>Caption</b>line one sells it<i class="sheet__cur"></i></p>
+          </div>
+        </div>
+        <div class="poster__glare"></div>
+        <div class="poster__top mono"><span>EP 01</span><span>Content writing</span></div>
+        <div class="poster__body">
+          <h3 class="poster__title">The writers' room</h3>
+          <p class="poster__log">Every reel starts as a page.</p>
+          <p class="poster__bill">research · hooks · scripts · captions · the doc</p>
+        </div>
+      </article>
+      <article class="poster poster--cast reveal" tabindex="0" role="button" data-episode="casting" data-cursor="Play" aria-label="Open episode 02, Casting call">
+        <div class="poster__media">
+          <video muted loop playsinline preload="none" poster="assets/reels/prudhvi.jpg"><source src="assets/reels/prudhvi.mp4" type="video/mp4"></video>
+        </div>
+        <div class="poster__glare"></div>
+        <div class="poster__top mono"><span>EP 02</span><span>Influencers</span></div>
+        <div class="poster__body">
+          <h3 class="poster__title">Casting call</h3>
+          <p class="poster__log">Big reach is easy to buy. The right creator is harder to find.</p>
+          <p class="poster__bill">influencer marketing · scouting · briefs · creator collabs</p>
+        </div>
+      </article>
+      <article class="poster poster--asq reveal" tabindex="0" role="button" data-episode="asq" data-cursor="Play" aria-label="Open episode 03, The A Square season">
+        <div class="poster__media">
+          <video muted loop playsinline preload="none" poster="assets/reels/asq-poster.jpg"><source src="assets/reels/ravitej.mp4" type="video/mp4"></video>
+        </div>
+        <div class="poster__glare"></div>
+        <div class="poster__top mono"><span>EP 03</span><span>Project</span></div>
+        <div class="poster__body">
+          <p class="poster__stat mono">15M+ views · ₹2L budget</p>
+          <h3 class="poster__title">The A Square season</h3>
+          <p class="poster__log">Two months. ₹2 lakh. 1.5 crore views.</p>
+          <p class="poster__bill">a square go karting · jul–aug 2026 · 120 posts · 60 creator and partner collabs</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SCENE 05: FAN FAVOURITES ========== -->
+<section class="reels scene" id="reels" data-grade="reels" data-scene="Fan favourites">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="mono kicker">Fan favourites</p>
+      <h2 class="h2">The reels people couldn't scroll past.</h2>
+      <p class="sec-sub">A glimpse of the feeds I run every week, blurred on purpose. The full reel is one message away.</p>
+    </div>
+  </div>
+  <div class="strip strip--blur" id="strip" aria-hidden="true">
+   <div class="strip__in">
+    <div class="strip__holes"></div>
+    <div class="strip__track" id="stripTrack">
+      <div class="reel"><video muted loop playsinline preload="none" poster="assets/reels/aggiraj.jpg"><source src="assets/reels/aggiraj.mp4" type="video/mp4"></video></div>
+      <div class="reel"><video muted loop playsinline preload="none" poster="assets/reels/sontymonty.jpg"><source src="assets/reels/sontymonty.mp4" type="video/mp4"></video></div>
+      <div class="reel reel--wide"><video muted loop playsinline preload="none" poster="assets/reels/mangal-tmt.jpg"><source src="assets/reels/mangal-tmt.mp4" type="video/mp4"></video></div>
+      <div class="reel"><video muted loop playsinline preload="none" poster="assets/reels/pooja.jpg"><source src="assets/reels/pooja.mp4" type="video/mp4"></video></div>
+      <div class="reel"><video muted loop playsinline preload="none" poster="assets/reels/5monkeys.jpg"><source src="assets/reels/5monkeys.mp4" type="video/mp4"></video></div>
+      <div class="reel"><video muted loop playsinline preload="none" poster="assets/reels/prudhvi.jpg"><source src="assets/reels/prudhvi.mp4" type="video/mp4"></video></div>
+      <div class="reel"><video muted loop playsinline preload="none" poster="assets/reels/aca.jpg"><source src="assets/reels/aca.mp4" type="video/mp4"></video></div>
+      <div class="reel reel--wide"><video muted loop playsinline preload="none" poster="assets/reels/fmm-film.jpg"><source src="assets/reels/fmm-film.mp4" type="video/mp4"></video></div>
+    </div>
+    <div class="strip__holes"></div>
+   </div>
+   <a class="strip__cta" href="#contact" data-cursor="Ask">There's a full reel behind this blur. <b>Ask me →</b></a>
+  </div>
+</section>
+
+<!-- ========== SCENE 06: BEHIND THE SCENES ========== -->
+<section class="bts scene" id="bts" data-grade="bts" data-scene="Behind the scenes">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="mono kicker">Behind the scenes</p>
+      <h2 class="h2 bts__h">20+ accounts. A crew of six. 1 Google Sheet holding it all together.</h2>
+    </div>
+    <div class="flow" id="flow">
+      <div class="flow__line"><span class="flow__head"></span></div>
+      <div class="frame"><b>01</b><h3>Brief</h3><p>What the client actually needs this month</p></div>
+      <div class="frame"><b>02</b><h3>Calendar</h3><p>Every post planned in one Google Sheet</p></div>
+      <div class="frame"><b>03</b><h3>Shoot</h3><p>With our cinematographer, references in hand, weekends included</p></div>
+      <div class="frame"><b>04</b><h3>Edit &amp; approve</h3><p>Editors and designer make the changes; I check, then my manager</p></div>
+      <div class="frame"><b>05</b><h3>Schedule</h3><p>Meta Business Suite, Hootsuite, Metricool</p></div>
+      <div class="frame"><b>06</b><h3>Report</h3><p>Weekly and monthly, in numbers</p></div>
+    </div>
+    <div class="bts__grid">
+      <div class="note reveal">
+        <p class="mono kicker">The crew</p>
+        <p class="note__big">A busy startup and a small crew. I was the link between all of them, and taking that responsibility was a great experience.</p>
+        <ul class="crew">
+          <li><b class="mono">Cinematographer · 1</b><span>I assisted on the shoots: showing reference reels and planning each shot and its framing before we rolled.</span></li>
+          <li><b class="mono">Video editors · 2</b><span>I briefed every edit and carried the changes between the client and the edit until the reel was right.</span></li>
+          <li><b class="mono">Graphic designer · 1</b><span>Briefs, references and rounds of changes on every poster and creative.</span></li>
+          <li><b class="mono">Interns · 2</b><span>I trained them, assigned their work and reviewed it. Both got full-time offers after three months.</span></li>
+        </ul>
+      </div>
+      <div class="note reveal">
+        <p class="mono kicker">Toolkit</p>
+        <div class="kit">
+          <div class="kit__row"><p class="kit__l mono">Plan &amp; write</p><div class="chips"><span class="chip" data-cursor="Tool">Google Sheets</span><span class="chip chip--ai" data-cursor="AI">Claude</span><span class="chip chip--ai" data-cursor="AI">ChatGPT</span></div></div>
+          <div class="kit__row"><p class="kit__l mono">Create</p><div class="chips"><span class="chip" data-cursor="Tool">Canva</span><span class="chip" data-cursor="Tool">CapCut</span><span class="chip chip--ai" data-cursor="AI">Google Gemini<small>AI images</small></span><span class="chip chip--ai" data-cursor="AI">Google Flow<small>AI video</small></span></div></div>
+          <div class="kit__row"><p class="kit__l mono">Publish</p><div class="chips"><span class="chip" data-cursor="Tool">Meta Business Suite</span><span class="chip" data-cursor="Tool">Hootsuite</span><span class="chip" data-cursor="Tool">Metricool</span><span class="chip" data-cursor="Tool">Google My Business</span></div></div>
+          <div class="kit__row"><p class="kit__l mono">Ads &amp; reports</p><div class="chips"><span class="chip" data-cursor="Tool">Meta Ads Manager</span><span class="chip" data-cursor="Tool">Instagram Insights</span><span class="chip" data-cursor="Tool">Meta Business Suite Insights</span><span class="chip" data-cursor="Tool">Metricool analytics</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SCENE 07: DIRECTOR'S NOTE ========== -->
+<section class="about scene" id="about" data-grade="about" data-scene="Director's note">
+  <div class="wrap about__grid">
+    <div class="about__photo reveal" data-cursor="Tap">
+      <div class="about__bg" aria-hidden="true">
+        <span>Strategy ✦ Reels ✦ Creators ✦ Shoots ✦ Scripts ✦ Strategy ✦ Reels ✦ Creators ✦ Shoots ✦ Scripts ✦ </span>
+        <span>Brands ✦ Hooks ✦ Captions ✦ Collabs ✦ Growth ✦ Brands ✦ Hooks ✦ Captions ✦ Collabs ✦ Growth ✦ </span>
+        <span>Strategy ✦ Reels ✦ Creators ✦ Shoots ✦ Scripts ✦ Strategy ✦ Reels ✦ Creators ✦ Shoots ✦ Scripts ✦ </span>
+        <span>Brands ✦ Hooks ✦ Captions ✦ Collabs ✦ Growth ✦ Brands ✦ Hooks ✦ Captions ✦ Collabs ✦ Growth ✦ </span>
+        <span>Strategy ✦ Reels ✦ Creators ✦ Shoots ✦ Scripts ✦ Strategy ✦ Reels ✦ Creators ✦ Shoots ✦ Scripts ✦ </span>
+      </div>
+      <div class="about__halo"></div>
+      <img src="assets/mohammed.webp" alt="" loading="lazy" draggable="false">
+      <div class="about__bricks" aria-hidden="true"></div>
+      <span class="about__tap mono" aria-hidden="true">Tap me ✦</span>
+    </div>
+    <div>
+      <p class="mono kicker reveal">Director's note</p>
+      <p class="subs" id="subs">I work between the client and the crew. I take the brief, plan the content, assist the cinematographer on shoots, and carry changes to the editors and designer until each post is right. That's my work every day, across 20+ brands.</p>
+      <dl class="credits-list reveal">
+        <div><dt>Now playing</dt><dd>Digital Marketing Specialist, Famous Multi Media<small>Jun 2026 – now · <span data-since="2026-06">6 months</span></small></dd></div>
+        <div><dt>Freelance</dt><dd>Digital Marketing Manager, VFC Media<small>Apr – Jun 2026 · 3 months</small></dd></div>
+        <div><dt>Previously</dt><dd>Social Media Intern, Leadraft<small>Jan – Apr 2026 · 4 months</small></dd></div>
+        <div><dt>Family business</dt><dd>Apparel marketing for Royal Star, our family business that manufactures men's suits, shirts and pants<small>Jun – Dec 2025 · 7 months</small></dd></div>
+        <div><dt>Trained at</dt><dd>B.Tech Computer Science, Raghu Engineering College, Visakhapatnam<small>2021 – 2025 · CGPA 8.15</small></dd></div>
+        <div><dt>Certified</dt><dd><ul class="certs">
+          <li>Social Media Management<small>Meta · Coursera</small></li>
+          <li>Google AI for Everyone<small>Google · edX</small></li>
+          <li>Leading Teams: Developing as a Leader<small>University of Illinois Urbana-Champaign · Coursera</small></li>
+          <li>Bridging the Gap between Strategy Design and Delivery<small>Brightline Initiative · Coursera</small></li>
+        </ul></dd></div>
+        <div><dt>In progress</dt><dd>Google Digital Marketing &amp; E-commerce<small>Google · Coursera</small></dd></div>
+        <div><dt>Does</dt><dd>Content strategy · influencer marketing · shoots</dd></div>
+        <div><dt>Industries</dt><dd>Real estate · hospitals · cafés · hotels · apparel · B2B businesses · interior designers · schools · colleges · and more</dd></div>
+        <div><dt>Clients in</dt><dd>Visakhapatnam · Hyderabad · Dubai</dd></div>
+        <div><dt>Speaks</dt><dd>English · Hindi · Urdu · Telugu</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="wrap offcam">
+    <div class="offcam__text reveal">
+      <p class="mono kicker">Off camera · drag them around</p>
+      <p class="offcam__line serif">The other days of my week, where I enjoyed teaching at U&amp;I Trust.</p>
+    </div>
+    <div class="polaroids" id="polaroids">
+      <figure class="pol" style="--r:-6deg" data-cursor="Drag"><div class="pol__img pol__img--photo"><img src="assets/offcam/uandi-class.jpg" alt="Volunteers and kids reading a fruits chart at U&amp;I Trust" loading="lazy" draggable="false"></div><figcaption>Class time</figcaption></figure>
+      <figure class="pol" style="--r:3deg" data-cursor="Drag"><div class="pol__img pol__img--photo"><img src="assets/offcam/uandi-crew.jpg" alt="The U&amp;I Vizag volunteer team" loading="lazy" draggable="false" style="object-position:50% 40%"></div><figcaption>The volunteer crew</figcaption></figure>
+      <figure class="pol" style="--r:-3deg" data-cursor="Drag"><div class="pol__img pol__img--photo"><img src="assets/offcam/uandi-childrens-day.jpg" alt="Children's Day at U&amp;I Vizag, kids holding their drawings" loading="lazy" draggable="false"></div><figcaption>Children's Day, #CreativityWithKids</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SCENE 08: END CREDITS ========== -->
+<section class="credits scene" id="credits" data-grade="credits" data-scene="End credits">
+  <div class="wrap credits__grid">
+    <div class="reveal">
+      <p class="mono kicker">End credits</p>
+      <h2 class="h2">Starring, in order of appearance</h2>
+      <p class="credits__dir serif">Directed by Mohammed Ismail.<br>Produced on startup budgets.</p>
+    </div>
+    <div class="roll" data-cursor="Brands">
+      <div class="roll__track" id="roll"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SCENE 09: FINAL SCENE ========== -->
+<section class="final scene" id="contact" data-grade="final" data-scene="Final scene">
+  <div class="wrap final__grid">
+    <div>
+      <p class="mono kicker reveal">Final scene</p>
+      <h2 class="final__h reveal">Every series needs a next season.</h2>
+      <p class="final__s serif reveal">Let's talk about yours.</p>
+    </div>
+    <div class="ticket" id="ticket">
+      <div class="ticket__main">
+        <p class="mono">Admit one · Row M · Seat 1</p>
+        <p class="ticket__t">An interview with Mohammed Ismail</p>
+        <div class="ticket__reveal" id="ticketReveal">
+          <a class="tbtn" href="tel:+919550558332" data-cursor="Call"><span class="mono">Mobile</span>+91 9550558332<em class="mono">call</em></a>
+          <button class="tbtn" id="copyEmail" data-cursor="Copy"><span class="mono">Email</span>ismailmd140903@gmail.com<em class="mono">copy</em></button>
+          <a class="tbtn" href="https://www.linkedin.com/in/mohammed-ismail-45808b304/" target="_blank" rel="noopener" data-cursor="Open"><span class="mono">LinkedIn</span>mohammed-ismail-45808b304<em class="mono">↗</em></a>
+        </div>
+        <p class="ticket__hint mono" id="ticketHint">Drag the stub to tear it →</p>
+      </div>
+      <button class="ticket__stub" id="stub" data-cursor="Tear" aria-label="Tear the ticket to show contact details"><span class="mono">No. 0001</span><span class="ticket__tear">Tear</span></button>
+    </div>
+  </div>
+  <footer class="ftr">
+    <p class="mono">Planned and built with AI · Directed by Mohammed Ismail · © 2026</p>
+    <a href="#top" class="mono" data-cursor="Rewind">Rewind ↑</a>
+  </footer>
+  <div class="post">
+    <p class="mono kicker">Post-credits scene</p>
+    <p class="serif">Still scrolling? That's the kind of retention I build for brands.</p>
+  </div>
+</section>
+</main>
+
+<!-- ========== TIMELINE HUD ========== -->
+<div class="hud" id="hud" aria-hidden="true">
+  <div class="hud__row mono"><span><span class="rec"></span> <span id="hudScene">Opening</span></span><span id="tc">00:00:00:00</span></div>
+  <div class="hud__track" id="hudTrack"><div class="hud__fill" id="hudFill"></div></div>
+</div>
+
+<!-- ========== EPISODE PLAYER ========== -->
+<div class="curtain" id="curtain" aria-hidden="true"><div class="curtain__t" id="curtainT"></div><div class="curtain__b"></div><p class="curtain__card" id="curtainCard"></p></div>
+
+<div class="ep" id="ep-writers" data-ep-grade="writers" role="dialog" aria-modal="true" aria-label="Episode 01, The writers' room" hidden>
+  <button class="ep__close" data-close data-cursor="Close" aria-label="Close episode">✕</button>
+  <div class="ep__in">
+    <div class="clap" data-cursor="Clap"><div class="clap__arm"></div><div class="clap__board mono"><span>Prod. <b>M. Ismail</b></span><span>Scene <b>01</b></span><span>Take <b>01</b></span><span>Desk <b>Research · hooks · scripts · captions</b></span></div></div>
+    <p class="mono kicker">Episode 01 · Content writing · How I work</p>
+    <h2 class="ep__t">The writers' room</h2>
+    <p class="ep__log serif">Every reel starts as a page.</p>
+    <p class="lead">Before anything is shot, it's written. This is how a brief becomes a script, a caption and a document the shoot team can work from.</p>
+    <p class="selnote">Every brand gets its own script. The process below stays the same.</p>
+
+    <div class="loop" aria-label="The whole process, start to finish">
+      <span class="loop__s">Brief</span><i class="loop__a" aria-hidden="true">→</i>
+      <span class="loop__s loop__s--k">Research</span><i class="loop__a" aria-hidden="true">→</i>
+      <span class="loop__s loop__s--k">Hook</span><i class="loop__a" aria-hidden="true">→</i>
+      <span class="loop__s loop__s--k">Body</span><i class="loop__a" aria-hidden="true">→</i>
+      <span class="loop__s loop__s--k">Close</span><i class="loop__a" aria-hidden="true">→</i>
+      <span class="loop__s loop__s--k">Caption</span><i class="loop__a" aria-hidden="true">→</i>
+      <span class="loop__s loop__s--k">Script doc</span><i class="loop__a" aria-hidden="true">→</i>
+      <span class="loop__s">Sign-off</span><i class="loop__a" aria-hidden="true">→</i>
+      <span class="loop__s">Shoot</span><i class="loop__a" aria-hidden="true">→</i>
+      <span class="loop__s">Edit</span><i class="loop__a" aria-hidden="true">→</i>
+      <span class="loop__s">Post</span><i class="loop__a" aria-hidden="true">→</i>
+      <span class="loop__s">Report</span>
+      <span class="loop__back mono">↺ The report feeds the next brief</span>
+    </div>
+    <p class="loop__note mono">Highlighted: the writing. Each step is opened up below.</p>
+
+    <p class="mono kicker wr__h">The process</p>
+    <h3 class="wr__t">Six steps from brief to script.</h3>
+    <div class="rnotes">
+      <div class="rn"><b class="mono">Step 1</b><h4>Research</h4><p>The brief, the audience, what's trending and what already worked on the page. Reference reels and audio go into a sheet with a note on why each one works.</p></div>
+      <div class="rn"><b class="mono">Step 2</b><h4>Hook</h4><p>The first two seconds. I write a few options and keep the one that names the audience or shows the payoff. On screen, short enough to read at a glance.</p></div>
+      <div class="rn"><b class="mono">Step 3</b><h4>Body</h4><p>Beats, not paragraphs. A new shot every few seconds, and on-screen text that tells the story with the sound off.</p></div>
+      <div class="rn"><b class="mono">Step 4</b><h4>Close</h4><p>One ask: visit, book, tag, enquire. Never three.</p></div>
+      <div class="rn"><b class="mono">Step 5</b><h4>Caption</h4><p>The first line works on its own in the preview. Then the details, then a few specific hashtags.</p></div>
+      <div class="rn"><b class="mono">Step 6</b><h4>The doc</h4><p>Everything goes into one script doc, so the shoot team or the creator never has to guess.</p></div>
+    </div>
+
+    <p class="mono kicker wr__h">Same process, different script</p>
+    <h3 class="wr__t">The client decides the script.</h3>
+    <p class="lead wr__p">The steps stay the same, but no two scripts read alike. Real estate, cafés, B2B businesses, play zones and many more: every business speaks to a different audience, so the hook, the tone, the pace and the ask change with it. The client’s brief and requirements decide how each script is written.</p>
+
+    <p class="mono kicker wr__h">The document</p>
+    <h3 class="wr__t">One doc goes to the shoot. Nobody has to guess.</h3>
+    <div class="doc">
+      <div class="doc__head"><p>Script · Client · Draft 1</p><span class="doc__ex">Template</span><h4>Post title</h4></div>
+      <dl class="doc__meta">
+        <div><dt>Client</dt><dd><span class="ph" style="--w:70%"></span></dd></div>
+        <div><dt>Format</dt><dd><span class="ph" style="--w:60%"></span></dd></div>
+        <div><dt>Goal</dt><dd><span class="ph" style="--w:80%"></span></dd></div>
+        <div><dt>Audience</dt><dd><span class="ph" style="--w:75%"></span></dd></div>
+        <div><dt>Audio</dt><dd><span class="ph" style="--w:65%"></span></dd></div>
+        <div><dt>Cast</dt><dd><span class="ph" style="--w:55%"></span></dd></div>
+        <div><dt>Shoot</dt><dd><span class="ph" style="--w:70%"></span></dd></div>
+        <div><dt>Post date</dt><dd><span class="ph" style="--w:50%"></span></dd></div>
+      </dl>
+      <table class="doc__shots">
+        <thead><tr><th>#</th><th>Time</th><th>Shot</th><th>On screen</th><th>Sound</th></tr></thead>
+        <tbody>
+          <tr><td data-l="#">1</td><td data-l="Time">0:00</td><td data-l="Shot"><span class="ph" style="--w:85%"></span></td><td data-l="On screen"><span class="ost">Hook</span></td><td data-l="Sound"><span class="ph" style="--w:70%"></span></td></tr>
+          <tr><td data-l="#">2</td><td data-l="Time">0:02</td><td data-l="Shot"><span class="ph" style="--w:70%"></span></td><td data-l="On screen"><span class="ph" style="--w:60%"></span></td><td data-l="Sound"><span class="ph" style="--w:55%"></span></td></tr>
+          <tr><td data-l="#">3</td><td data-l="Time">0:05</td><td data-l="Shot"><span class="ph" style="--w:90%"></span></td><td data-l="On screen"><span class="ph" style="--w:45%"></span></td><td data-l="Sound"><span class="ph" style="--w:65%"></span></td></tr>
+          <tr><td data-l="#">4</td><td data-l="Time">0:15</td><td data-l="Shot"><span class="ph" style="--w:65%"></span></td><td data-l="On screen"><span class="ost">Close</span></td><td data-l="Sound"><span class="ph" style="--w:50%"></span></td></tr>
+        </tbody>
+      </table>
+      <div class="doc__capt">
+        <b class="doc__lbl">Caption</b>
+        <span class="ph" style="--w:62%"></span><span class="ph" style="--w:88%"></span><span class="ph" style="--w:74%"></span>
+        <span class="ph ph--tags" style="--w:46%"></span>
+      </div>
+      <div class="doc__sign">
+        <b class="doc__lbl">Sign-off</b>
+        <span class="dstamp">Written · M. Ismail</span>
+        <span class="dstamp">Checked · Manager</span>
+        <span class="dstamp">Approved · Client "ok"</span>
+      </div>
+    </div>
+
+    <button class="upnext" data-goto="casting" data-cursor="Next"><span class="mono">Up next · Episode 02</span><b>Casting call</b><i class="upnext__bar"></i></button>
+  </div>
+</div>
+
+<div class="ep" id="ep-asq" data-ep-grade="asq" role="dialog" aria-modal="true" aria-label="Episode 03, The A Square season" hidden>
+  <div class="castwall castwall--asq" aria-hidden="true"><div class="castwall__grid" id="asqGrid"></div><div class="castwall__shade"></div></div>
+  <button class="ep__close" data-close data-cursor="Close" aria-label="Close episode">✕</button>
+  <div class="ep__in">
+    <div class="clap" data-cursor="Clap"><div class="clap__arm"></div><div class="clap__board mono"><span>Prod. <b>M. Ismail</b></span><span>Scene <b>03</b></span><span>Take <b>01</b></span><span>Client <b>A Square Go Karting · Jul–Aug 2026</b></span></div></div>
+    <p class="mono kicker">Episode 03 · One of my projects · July–August 2026</p>
+    <h2 class="ep__t">The A Square season</h2>
+    <p class="ep__log serif">Two months. ₹2 lakh. 1.5 crore views.</p>
+    <p class="lead">A Square Go Karting sells speed: go-karting, helicopter rides, food and outdoor adventure. For July and August 2026 I ran its Instagram end to end: the plan, the shoots, the creators, the offers and every post. It's one of the projects I've handled, and one with the most deliverables in a month.</p>
+    <div class="callsheet">
+      <div><b class="mono">The client</b><p>Four locations across Andhra Pradesh.</p></div>
+      <div><b class="mono">The goal</b><p>More footfall at every track, driven by creator collabs and video, mostly on organic reach.</p></div>
+      <div><b class="mono">The audience</b><p>Middle and upper-middle-class families who can afford a few laps, plus office crowds and college students hunting for a weekend spot.</p></div>
+    </div>
+
+    <div class="budget">
+      <div class="budget__big"><span class="stamp">Wrapped on budget</span><span class="mono">Total budget · 2 months · everything</span><b class="budget__num" data-count="200000" data-fmt="inr" data-prefix="₹">₹2,00,000</b></div>
+      <div class="budget__copy">
+        <p>That one number had to pay for every barter collab, every nano, micro and macro creator, every shoot, and our own agency fee. Stretching it far enough to get real views on the page was the hardest part of the job.</p>
+        <p class="budget__win serif">We stayed inside the ₹2 lakh, and the page still pulled 1.5 crore views.</p>
+        <div class="budget__chips"><span>Barter collabs</span><span>Nano and micro creators</span><span>Macro creators</span><span>Shoots</span><span>Agency fee</span></div>
+      </div>
+    </div>
+
+    <div class="boxoffice">
+      <div class="bo"><b data-count="15" data-suffix="M+">15M+</b><span class="mono">Views generated in two months</span></div>
+      <div class="bo"><b data-count="120">120</b><span class="mono">Posts in 62 days</span></div>
+      <div class="bo"><b data-count="60">60</b><span class="mono">Creator and partner collabs</span></div>
+      <div class="bo"><b data-count="12.7" data-dec="1" data-suffix="×">12.7×</b><span class="mono">Creator reels vs the page's own (median views)</span></div>
+    </div>
+    <p class="bo__note mono">Views = Instagram plays on public reels, counted December 2026.</p>
+
+    <div class="ep__steps ep__steps--solo">
+        <div class="step"><b class="mono">The brief</b><p>Fill the tracks through the monsoon months, mostly on organic reach, with ₹2 lakh for everything.</p></div>
+        <div class="step"><b class="mono">The plan</b><p>One monsoon umbrella campaign, fed by offers (Buy 2 Get 1, free laps, the Independence Day "1947 cashback"), festival hooks (Friendship Day, Raksha Bandhan), events (the Mystery Circuit with openCT, the Red Bull F1 car) and a wave of local creators.</p></div>
+        <div class="step"><b class="mono">Outreach</b><p>We built an outreach list of creators in every major Andhra Pradesh city, because the tracks are spread across the state, and pitched them one by one.</p></div>
+        <div class="step"><b class="mono">On set</b><p>60 posts from A Square and 60 collabs: 30 influencer reels, 16 brand and partner posts, 12 local pages and 2 branch accounts.</p></div>
+        <div class="step"><b class="mono">Box office</b><p>15M+ views. Creator reels pulled a median of 45,300 views against 3,576 for the page's own, so the creator budget did the heavy lifting.</p></div>
+    </div>
+
+    <p class="mono kicker look__h">The look · how the page dresses every reel</p>
+    <p class="look__intro">109 of the 120 posts were reels, so the house style is built for the 9:16 frame. Three rules, read straight off the footage.</p>
+    <div class="look">
+      <div class="look__col">
+        <b class="mono look__label">01 · Colour</b>
+        <div class="swatches">
+          <button class="sw" style="--c:#E21751" data-hex="#E21751" data-cursor="Copy"><i></i><span><b>Grid red</b><em class="mono">#E21751</em>Offers, shirts, tyre walls</span></button>
+          <button class="sw" style="--c:#010D4F" data-hex="#010D4F" data-cursor="Copy"><i></i><span><b>Floodlight navy</b><em class="mono">#010D4F</em>Night laps, booking cards</span></button>
+          <button class="sw" style="--c:#6AC7E2" data-hex="#6AC7E2" data-cursor="Copy"><i></i><span><b>Monsoon sky</b><em class="mono">#6AC7E2</em>Daytime backdrops</span></button>
+          <button class="sw" style="--c:#E9F2F8" data-hex="#E9F2F8" data-cursor="Copy"><i></i><span><b>Tyre white</b><em class="mono">#E9F2F8</em>Every headline</span></button>
+          <button class="sw" style="--c:#181D24" data-hex="#181D24" data-cursor="Copy"><i></i><span><b>Strip ink</b><em class="mono">#181D24</em>The booking strip</span></button>
+        </div>
+        <p class="look__note">Red sells, blue sets the hour. Nothing else gets a vote.</p>
+      </div>
+      <div class="look__col">
+        <b class="mono look__label">02 · Type</b>
+        <div class="spec spec--hook"><span class="spec__a">Monsoon</span><span class="spec__b">season</span><em class="mono">Hook · heavy sans in white, 1–3 words, thin second line tucked under</em></div>
+        <div class="spec spec--offer"><span>2 + 1 Free</span><em class="mono">Offer · red numerals, the biggest thing on screen</em></div>
+        <div class="spec spec--info"><span>Tele &amp; website booking</span><em class="mono">Info · small, spaced out, saved for the end card</em></div>
+      </div>
+      <div class="look__col">
+        <b class="mono look__label">03 · Spacing</b>
+        <div class="space">
+          <div class="frame916" aria-hidden="true">
+            <img src="assets/reels/asq-poster.jpg" alt="" loading="lazy">
+            <i class="zone zone--hook" data-z="hook"><span>Hook</span></i>
+            <i class="zone zone--subj" data-z="subj"><span>Subject</span></i>
+            <i class="zone zone--strip" data-z="strip"><span>Book now</span></i>
+          </div>
+          <ol class="rules">
+            <li data-z="hook">Hook in the top fifth, centred. Never more than three words.</li>
+            <li data-z="subj">Person or kart dead centre, so the profile grid's crop still shows them.</li>
+            <li data-z="strip">Booking strip bottom right on every offer shot: website and phone.</li>
+            <li>A new shot every 2–3 seconds. The last one is the address card.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <p class="mono kicker proc__h">The process · from trend to results</p>
+    <div class="proc">
+      <button class="proc__item" data-img="assets/process/asquare-reference-reels.png" data-cursor="Open"><img src="assets/process/asquare-reference-reels.png" alt="Google Sheet of reference reels with concept notes" loading="lazy"><span class="mono">01 · Reference reels</span></button>
+      <button class="proc__item" data-img="assets/process/asquare-concept-board.png" data-cursor="Open"><img src="assets/process/asquare-concept-board.png" alt="Concept board with approved ideas marked ok" loading="lazy"><span class="mono">02 · Concept board and approvals</span></button>
+      <button class="proc__item" data-img="assets/process/asquare-content-log.png" data-cursor="Open"><img src="assets/process/asquare-content-log.png" alt="Content log of every post with views, likes and comments" loading="lazy"><span class="mono">03 · Content log</span></button>
+      <button class="proc__item" data-img="assets/process/asquare-summary.png" data-cursor="Open"><img src="assets/process/asquare-summary.png" alt="Summary of July and August results: posts by who posted and by content theme" loading="lazy"><span class="mono">04 · Results summary</span></button>
+    </div>
+
+    <button class="upnext" data-goto="reels" data-cursor="Next"><span class="mono">Up next · The reel wall</span><b>Fan favourites</b><i class="upnext__bar"></i></button>
+  </div>
+</div>
+
+<div class="imgbox" id="imgbox" role="dialog" aria-modal="true" aria-label="Screenshot" hidden>
+  <button class="ep__close" data-close-img data-cursor="Close" aria-label="Close screenshot">✕</button>
+  <figure><img id="imgboxImg" alt=""><figcaption class="mono" id="imgboxCap"></figcaption></figure>
+</div>
+
+<div class="ep" id="ep-casting" data-ep-grade="casting" role="dialog" aria-modal="true" aria-label="Episode 02, Casting call" hidden>
+  <div class="castwall" aria-hidden="true"><div class="castwall__grid" id="castGrid"></div><div class="castwall__shade"></div></div>
+  <button class="ep__close" data-close data-cursor="Close" aria-label="Close episode">✕</button>
+  <div class="ep__in">
+    <div class="clap" data-cursor="Clap"><div class="clap__arm"></div><div class="clap__board mono"><span>Prod. <b>M. Ismail</b></span><span>Scene <b>02</b></span><span>Take <b>01</b></span><span>Genre <b>Influencer marketing</b></span></div></div>
+    <p class="mono kicker">Episode 02 · Influencer marketing</p>
+    <h2 class="ep__t">Casting call</h2>
+    <p class="ep__log serif">Big reach is easy to buy. The right creator is harder to find.</p>
+    <p class="lead">I find, pitch, brief and manage creators, then make sure the video actually works for the brand.</p>
+    <p class="selnote">What follows is selected work. I've also run creator campaigns for real estate, cafés and a few other industries, matching each one to creators who fit its genre and audience.</p>
+    <div class="cast">
+      <button class="castcard" data-cursor="Flip"><span class="castcard__f"><b class="mono">01</b>Scout</span><span class="castcard__b">Creators whose audience matches the client's customers, not just the biggest follower count.</span></button>
+      <button class="castcard" data-cursor="Flip"><span class="castcard__f"><b class="mono">02</b>Pitch</span><span class="castcard__b">DM outreach with a clear idea, not a copy-paste ask.</span></button>
+      <button class="castcard" data-cursor="Flip"><span class="castcard__f"><b class="mono">03</b>Negotiate</span><span class="castcard__b">Deliverables and budget that work for both sides.</span></button>
+      <button class="castcard" data-cursor="Flip"><span class="castcard__f"><b class="mono">04</b>Brief</span><span class="castcard__b">Script, shot list and key message, so the video stays on brand.</span></button>
+      <button class="castcard" data-cursor="Flip"><span class="castcard__f"><b class="mono">05</b>Ship</span><span class="castcard__b">Shoot, edits, approvals and posting dates, all coordinated.</span></button>
+    </div>
+    <div class="castcount">
+      <span class="castcount__n">200</span>
+      <p><b class="mono">The longlist</b>creators, roughly, scouted and tracked across Andhra Pradesh for the A Square campaign alone. Glimpses of creator reels I've shipped are playing behind this page.</p>
+    </div>
+
+    <p class="mono kicker scout__h">The scouting sheet</p>
+    <p class="scout__intro">Every creator goes into a sheet before they get a DM: handle, followers, gender and niche (food, vlog, couple, UGC). Names are blurred here. In the real sheet, they aren't.</p>
+    <div class="scout">
+      <button class="proc__item" data-img="assets/process/influencer-sheet-1.png" data-cursor="Open"><img src="assets/process/influencer-sheet-1.png" alt="Influencer tracking sheet with followers and niche tags, names blurred" loading="lazy"><span class="mono">Creator tracker · page 1</span></button>
+      <button class="proc__item" data-img="assets/process/influencer-sheet-2.png" data-cursor="Open"><img src="assets/process/influencer-sheet-2.png" alt="Second page of the influencer tracking sheet, names blurred" loading="lazy"><span class="mono">Creator tracker · page 2</span></button>
+    </div>
+    <div class="trio">
+      <div class="trio__head"><p class="mono">SE Global Importers · home decor · July 2026</p><h3>Three creator reels. ₹40,000.</h3></div>
+      <div class="trio__stats">
+        <div><b data-count="6.9" data-dec="1" data-suffix="M">6.9M</b><span class="mono">Views</span></div>
+        <div><b data-count="147" data-suffix="K">147K</b><span class="mono">Likes</span></div>
+        <div><b data-count="939">939</b><span class="mono">Comments</span></div>
+      </div>
+      <p class="trio__note mono">Totals across the three reels, counted December 2026.</p>
+    </div>
+
+    <div class="step cast__box"><b class="mono">Box office</b><p>On A Square, creator reels pulled a median of 45,300 views. The brand's own reels: 3,576.</p></div>
+    <button class="upnext" data-goto="asq" data-cursor="Next"><span class="mono">Up next · Episode 03</span><b>The A Square season</b><i class="upnext__bar"></i></button>
+  </div>
+</div>
+
+<!-- ========== REEL LIGHTBOX ========== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Reel player" hidden>
+  <button class="ep__close" data-close-lb data-cursor="Close" aria-label="Close player">✕</button>
+  <div class="lightbox__in"><video id="lbVideo" controls playsinline></video><p class="mono" id="lbTitle"></p></div>
+</div>
+
+<!-- ========== RECRUITER CUT ========== -->
+<div class="cut" id="cut" role="dialog" aria-modal="true" aria-label="Recruiter cut: the 30-second version" hidden>
+  <div class="cut__card">
+    <button class="ep__close" data-close-cut data-cursor="Close" aria-label="Close recruiter cut">✕</button>
+    <p class="mono kicker">Recruiter cut · 30 seconds</p>
+    <h2 class="cut__name">Mohammed Ismail</h2>
+    <p class="cut__role">Digital Marketing Specialist · Visakhapatnam · Clients in Vizag, Hyderabad &amp; Dubai · Open to work</p>
+    <ul class="cut__list">
+      <li><b>Now</b><span>Digital Marketing Specialist, Famous Multi Media · Jun 2026 – now (<span data-since="2026-06">6 months</span>)</span></li>
+      <li><b>Freelance</b>Digital Marketing Manager, VFC Media · Apr – Jun 2026 (3 months)</li>
+      <li><b>Before</b>Social Media Intern, Leadraft · Jan – Apr 2026 (4 months)</li>
+      <li><b>Earlier</b>Apparel marketing for Royal Star, the family business that manufactures men's suits, shirts and pants · Jun – Dec 2025 (7 months)</li>
+      <li><b>Industries</b>Real estate · hospitals · cafés · hotels · apparel · B2B businesses · interior designers · schools · colleges · and more</li>
+      <li><b>Scale</b>20+ brands · 55–65 posts a week across the team · 4 platforms</li>
+      <li><b>Project</b>A Square Go Karting, Jul–Aug 2026: one of my projects with the most deliverables in a month. 120 posts, 15M+ views on a ₹2 lakh total budget</li>
+      <li><b>Team</b>Worked daily with 2 video editors, a graphic designer and a cinematographer (assisting on shoots with references, shots and framing); trained 2 interns, both got full-time offers</li>
+      <li><b>Strengths</b>Content strategy · social media management · influencer marketing · shoots · Meta ads</li>
+      <li><b>Education</b>B.Tech Computer Science, Raghu Engineering College, Visakhapatnam · 2021 – 2025 · CGPA 8.15</li>
+      <li><b>Certified</b>Social Media Management, Meta · Google AI for Everyone, Google (edX) · Leading Teams: Developing as a Leader, University of Illinois Urbana-Champaign · Bridging the Gap between Strategy Design and Delivery, Brightline Initiative · In progress: Google Digital Marketing &amp; E-commerce</li>
+    </ul>
+    <div class="cut__ctas"><a class="btn btn--ac" href="#contact" data-close-cut data-cursor="Go">Get in touch</a><a class="btn btn--ghost" href="https://www.linkedin.com/in/mohammed-ismail-45808b304/" target="_blank" rel="noopener" data-cursor="Open">LinkedIn ↗</a></div>
+  </div>
+</div>
+
+<div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
