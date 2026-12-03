@@ -343,8 +343,10 @@
   });
 
   /* ================= Posters + reels: tilt toward the mouse, play on hover ================= */
+  const silence = v => { v.muted = true; v.defaultMuted = true; v.volume = 0; };   // episode videos never play sound
   $$('.poster, .reel[data-src]').forEach(card => {
     const vid = $('video', card);
+    if (vid) { silence(vid); vid.addEventListener('volumechange', () => { if (!vid.muted || vid.volume) silence(vid); }); }
     card.addEventListener('pointermove', e => {
       if (e.pointerType !== 'mouse' || REDUCED) return;
       const r = card.getBoundingClientRect();
@@ -356,7 +358,7 @@
     });
     card.addEventListener('pointerenter', e => {
       if (e.pointerType !== 'mouse' || !vid) return;
-      vid.muted = !soundOn; vid.play().catch(() => {});
+      silence(vid); vid.play().catch(() => {});
     });
     card.addEventListener('pointerleave', () => {
       card.style.setProperty('--rx', '0deg'); card.style.setProperty('--ry', '0deg');
@@ -365,7 +367,7 @@
   });
   if (!FINE) {
     const tio = new IntersectionObserver(es => es.forEach(en => {
-      if (en.isIntersecting) en.target.play().catch(() => {}); else en.target.pause();
+      if (en.isIntersecting) { silence(en.target); en.target.play().catch(() => {}); } else en.target.pause();
     }), { threshold: .6 });
     $$('.poster video').forEach(v => tio.observe(v));
   }
@@ -398,7 +400,7 @@
   const lb = $('#lightbox'), lbv = $('#lbVideo');
   const openLB = (src, title) => {
     lb.hidden = false; body.style.overflow = 'hidden';
-    lbv.src = src; lbv.muted = false; lbv.play().catch(() => {});
+    lbv.src = src; silence(lbv); lbv.play().catch(() => {});
     $('#lbTitle').textContent = title;
     $('[data-close-lb]', lb).focus({ preventScroll: true });
   };
